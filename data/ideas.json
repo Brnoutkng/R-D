@@ -4145,7 +4145,45 @@
         "R-HARRIS-BILLET-CAMERA"
       ],
       "reviewed_on": "2026-11-28"
+    },
+    {
+      "id": "RD-130",
+      "slug": "pocket-relative-compression-checker",
+      "name": "Pocket relative compression checker",
+      "aliases": [
+        "Battery-clip compression balance checker",
+        "No-plug-removal compression screen"
+      ],
+      "category": "Workshop and race tools",
+      "kind": "product",
+      "status": "future-option",
+      "stage": "Owner shortlisted for low-cost feasibility; no prototype",
+      "summary": "A standalone pit or workshop tool for starter-equipped engines that compares cranking compression events without removing the spark plugs. Show the strongest event as 100 and the others relative to it. A supported No. 1 reference and firing order could optionally identify cylinders.",
+      "reason": "The owner previously used this method on an engine analyser and found it useful for spotting one or two weak cylinders. The case for a dedicated tool depends on low cost, easy setup and repeatable results; the method itself is established.",
+      "repo": null,
+      "repo_state": "R&D entry only; no dedicated build.",
+      "evidence_date": "2026-11-28",
+      "basis": "Owner-reported workshop experience and manufacturer documentation for existing diagnostic tools.",
+      "confidence": "High that the method is established; unverified for the proposed low-cost implementation and demand.",
+      "next_step": "If resumed, compare repeatability of a two-battery-clip voltage-only capture against conventional readings on known even and weak cylinders before designing hardware. Treat a separate current clamp as a likely cost disqualifier for the basic version.",
+      "reopen_trigger": "A low-cost two-clip test repeatedly detects a useful imbalance and rejects poor-quality traces instead of reporting a pass.",
+      "boundaries": [
+        "Relative imbalance only. No absolute pressure, guarantee of healthy compression or cylinder numbering without valid synchronisation.",
+        "Optional cylinder reference is fitment dependent, including accessible plug-lead pickup; no universal coil-on-plug support assumed.",
+        "Candidate only. No parts, prototype or development committed."
+      ],
+      "history": [
+        {
+          "date": "2026-11-28",
+          "decision": "Owner recalled comparing cylinders to a best event normalised to 100, with an inductive No. 1 reference when identifying cylinders was useful, and asked to add the idea to the list if it can be inexpensive."
+        }
+      ],
+      "source_ids": [
+        "C-NOV28-RELATIVE-COMPRESSION",
+        "R-PICO-RELATIVE-COMPRESSION",
+        "R-DITEX-RELATIVE-COMPRESSION"
+      ],
+      "reviewed_on": "2026-11-28"
     }
   ]
 }
-

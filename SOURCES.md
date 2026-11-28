@@ -866,3 +866,31 @@ Type: supplier listing. Source date: 2026-11-28.
 [Open source](https://harrisraceradios.com/products/gopro-billet-rollbar-mount)
 
 Product selected by the owner as the form reference. The earlier JOES comparison is the owner's description, not a claim that Harris sells a JOES product.
+
+### C-NOV28-RELATIVE-COMPRESSION
+
+**Owner feedback on a pocket relative-compression checker**
+
+Type: owner discussion. Source date: 2026-11-28.
+
+Owner used the method previously and asked to retain it as a low-cost feasibility idea, not a build.
+
+### R-PICO-RELATIVE-COMPRESSION
+
+**PicoDiagnostics relative compression test**
+
+Type: manufacturer documentation. Source date: 2026-11-28.
+
+[Open source](https://www.picoauto.com/library/picoscope-automotive-training/knowledge-base/picodiagnostics-compression-test)
+
+Established battery-terminal comparison and normalised display.
+
+### R-DITEX-RELATIVE-COMPRESSION
+
+**Ditex CarScope i-Tester manual**
+
+Type: manufacturer documentation. Source date: 2026-11-28.
+
+[Open source](https://autoditex.com/cms/user/files/i-testermanualena4rev20.pdf)
+
+Commercial standalone benchmark with a separate high-current clamp for relative compression.

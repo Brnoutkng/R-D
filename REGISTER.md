@@ -4,7 +4,7 @@ Reviewed 2026-11-17 · Australia/Melbourne
 
 This is the place to check what was considered, how far it got, why it stopped and what would justify another look.
 
-**83 primary records** are listed here. **46 unadopted research/naming records** are in [Research suggestions](RESEARCH_SUGGESTIONS.md). These are catalogue records, not a count of active products.
+**84 primary records** are listed here. **46 unadopted research/naming records** are in [Research suggestions](RESEARCH_SUGGESTIONS.md). These are catalogue records, not a count of active products.
 
 [Home](README.md) · [Detailed decisions](DECISIONS.md) · [Corrections and uncertainty](RECONCILIATION.md) · [Sources and coverage](SOURCES.md)
 
@@ -77,6 +77,7 @@ Status describes the decision to proceed, pause or stop. Stage describes work ac
 | [RD-127 — Carbon-fibre sprintcar steering box mounts](ideas/carbon-steering-box-mounts.md) | Paused — sourcing | Owner-machined working prototypes; production not established | No dedicated repo found | The home-router process took too much owner time for repeat production. New manufacturing contacts may provide an outsourced small-batch route. |
 | [RD-128 — Sprintcar torsion bar retainers](ideas/torsion-bar-retainers.md) | Future option | Owner-made prototypes in use; aluminium-body variant proposed only | No dedicated repo found | The owner still uses the prototypes but was not confident in the threaded printed section and did not pursue it for production. The aluminium-body variant has not been qualified. |
 | [RD-129 — Motorsport action camera mount](ideas/motorsport-action-camera-mount.md) | Future option | Owner idea with competitor and rule references; no prototype | No dedicated repo found | The owner has struggled to find mounts he trusts and selected the Harris billet mount as the relevant design reference rather than the newer JOES swivel-and-pivot assembly. Any advantage must be demonstrated for the complete camera-to-car assembly. |
+| [RD-130 — Pocket relative compression checker](ideas/pocket-relative-compression-checker.md) | Future option | Owner shortlisted for low-cost feasibility; no prototype | No dedicated repo found | The owner previously used this method on an engine analyser and found it useful for spotting one or two weak cylinders. The case for a dedicated tool depends on low cost, easy setup and repeatable results; the method itself is established. |
 
 ## Pit equipment
 

@@ -711,6 +711,30 @@
       "date": "2026-11-28",
       "url": "https://harrisraceradios.com/products/gopro-billet-rollbar-mount",
       "notes": "Product selected by the owner as the form reference. The earlier JOES comparison is the owner's description, not a claim that Harris sells a JOES product."
+    },
+    {
+      "id": "C-NOV28-RELATIVE-COMPRESSION",
+      "title": "Owner feedback on a pocket relative-compression checker",
+      "type": "owner discussion",
+      "date": "2026-11-28",
+      "url": null,
+      "notes": "Owner used the method previously and asked to retain it as a low-cost feasibility idea, not a build."
+    },
+    {
+      "id": "R-PICO-RELATIVE-COMPRESSION",
+      "title": "PicoDiagnostics relative compression test",
+      "type": "manufacturer documentation",
+      "date": "2026-11-28",
+      "url": "https://www.picoauto.com/library/picoscope-automotive-training/knowledge-base/picodiagnostics-compression-test",
+      "notes": "Established battery-terminal comparison and normalised display."
+    },
+    {
+      "id": "R-DITEX-RELATIVE-COMPRESSION",
+      "title": "Ditex CarScope i-Tester manual",
+      "type": "manufacturer documentation",
+      "date": "2026-11-28",
+      "url": "https://autoditex.com/cms/user/files/i-testermanualena4rev20.pdf",
+      "notes": "Commercial standalone benchmark with a separate high-current clamp for relative compression."
     }
   ],
   "repositories": [
@@ -893,4 +917,3 @@
     }
   ]
 }
-
