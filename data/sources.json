@@ -735,6 +735,38 @@
       "date": "2026-11-28",
       "url": "https://autoditex.com/cms/user/files/i-testermanualena4rev20.pdf",
       "notes": "Commercial standalone benchmark with a separate high-current clamp for relative compression."
+    },
+    {
+      "id": "C-NOV29-PRIVATE-LABEL-PLUGS",
+      "title": "Owner discussion: white-label spark plugs",
+      "type": "owner discussion",
+      "date": "2026-11-29",
+      "url": null,
+      "notes": "Owner asked to log the idea, not start sourcing."
+    },
+    {
+      "id": "R-BANQIU-PLUG-BRANDING",
+      "title": "BANQIU spark plug customisation",
+      "type": "supplier capabilities",
+      "date": "2026-11-29",
+      "url": "https://www.banqiusparkplug.com/solution",
+      "notes": "Advertises branding, packaging, heat range and resistance options and inspection reports. No confirmed minimum or price for a motorsport specification."
+    },
+    {
+      "id": "R-AFC-PLUG-BRANDING",
+      "title": "AFC / Ningbo Zhongxuan spark plug FAQ",
+      "type": "supplier documentation",
+      "date": "2026-11-29",
+      "url": "https://www.afcsparkplug.com/faq/",
+      "notes": "Advertises OEM branding and packaging, neutral boxes and standard samples subject to courier costs. No public branded minimum."
+    },
+    {
+      "id": "R-NEW-YAOYI-PLUG-BRANDING",
+      "title": "New Yaoyi K6RTC supplier listing",
+      "type": "supplier listing",
+      "date": "2026-11-29",
+      "url": "https://www.alibaba.com/product-detail/Factory-Direct-Iridium-Platinum-Spark-Plug_1601662363064.html",
+      "notes": "Advertises logo customisation at 100 pieces for this road-car example only; marking location and a motorsport equivalent are not established."
     }
   ],
   "repositories": [

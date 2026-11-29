@@ -4,7 +4,7 @@ Reviewed 2026-11-17 · Australia/Melbourne
 
 This is the place to check what was considered, how far it got, why it stopped and what would justify another look.
 
-**84 primary records** are listed here. **46 unadopted research/naming records** are in [Research suggestions](RESEARCH_SUGGESTIONS.md). These are catalogue records, not a count of active products.
+**85 primary records** are listed here. **46 unadopted research/naming records** are in [Research suggestions](RESEARCH_SUGGESTIONS.md). These are catalogue records, not a count of active products.
 
 [Home](README.md) · [Detailed decisions](DECISIONS.md) · [Corrections and uncertainty](RECONCILIATION.md) · [Sources and coverage](SOURCES.md)
 
@@ -101,6 +101,7 @@ Status describes the decision to proceed, pause or stop. Stage describes work ac
 | [RD-060 — Carbide tyre-grinding discs](ideas/tyre-grinding-discs.md) | Sourcing only | Sample/quality-assessment candidate only | Sourcing record; no dev repo | Exact bore, rated speed, consistency and quality documentation remain unresolved. |
 | [RD-061 — Digital magnetic angle meter](ideas/angle-meter.md) | Sourcing only | Small add-on candidate; no validated inventory | Sourcing record; no dev repo | Accuracy, repeatability, durability and landed margin still need sample comparison. |
 | [RD-062 — Safety-wire twisting pliers](ideas/safety-wire-pliers.md) | Sourcing only | Small add-on candidate; no validated inventory | Sourcing record; no dev repo | Jaw quality, mechanism reliability and small-order economics remain to be checked. |
+| [RD-131 — Private-label motorsport spark plugs](ideas/private-label-spark-plugs.md) | Future option | Owner-raised idea; preliminary public supplier scan only | Sourcing record; no dev repo | Private labelling is advertised, but a suitable race fitment, landed cost, minimum order and quality are not established. This is a thought to retain, not a sourcing project. |
 
 ## Software and internal tools
 

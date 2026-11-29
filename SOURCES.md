@@ -894,3 +894,41 @@ Type: manufacturer documentation. Source date: 2026-11-28.
 [Open source](https://autoditex.com/cms/user/files/i-testermanualena4rev20.pdf)
 
 Commercial standalone benchmark with a separate high-current clamp for relative compression.
+
+### C-NOV29-PRIVATE-LABEL-PLUGS
+
+**Owner discussion: white-label spark plugs**
+
+Type: owner discussion. Source date: 2026-11-29.
+
+Owner asked to log the idea, not start sourcing.
+
+### R-BANQIU-PLUG-BRANDING
+
+**BANQIU spark plug customisation**
+
+Type: supplier capabilities. Source date: 2026-11-29.
+
+[Open source](https://www.banqiusparkplug.com/solution)
+
+Advertises branding, packaging, heat range and resistance options and inspection reports. No confirmed minimum or price for a motorsport specification.
+
+### R-AFC-PLUG-BRANDING
+
+**AFC / Ningbo Zhongxuan spark plug FAQ**
+
+Type: supplier documentation. Source date: 2026-11-29.
+
+[Open source](https://www.afcsparkplug.com/faq/)
+
+Advertises OEM branding and packaging, neutral boxes and standard samples subject to courier costs. No public branded minimum.
+
+### R-NEW-YAOYI-PLUG-BRANDING
+
+**New Yaoyi K6RTC supplier listing**
+
+Type: supplier listing. Source date: 2026-11-29.
+
+[Open source](https://www.alibaba.com/product-detail/Factory-Direct-Iridium-Platinum-Spark-Plug_1601662363064.html)
+
+Advertises logo customisation at 100 pieces for this road-car example only; marking location and a motorsport equivalent are not established.
