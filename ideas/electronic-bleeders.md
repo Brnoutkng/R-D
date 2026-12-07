@@ -44,6 +44,10 @@ Credible retention proof, affordable repeatable valve supply and a viable comple
 - [DEC-038 — Previously investigated SMC valve](../DECISIONS.md#dec-038)
 - [DEC-039 — Latching/servo/proportional valve or pump expansion](../DECISIONS.md#dec-039)
 
+## Measured packaging evidence
+
+- [ARB 180103 and push-in elbow measurements, photos and fit calculation (8 Dec 2026)](../evidence/rd-016-arb-180103/README.md). Reference only; fitted bore and off-power hold are not yet proven.
+
 ## Sources
 
 [L-BLEEDER](../SOURCES.md#l-bleeder), [L-JOBS](../SOURCES.md#l-jobs), [C-NOV08](../SOURCES.md#c-nov08)
